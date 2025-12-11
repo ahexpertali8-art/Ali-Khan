@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Constellation Attendance",
+  "description": "A premium dark-themed attendance tracking system for employees and admins.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
